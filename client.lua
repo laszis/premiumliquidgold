@@ -23,8 +23,9 @@ loadGui.Parent = playerGui
 local loadFrame = Instance.new("Frame")
 loadFrame.Name = "LoaderFrame"
 loadFrame.Size = UDim2.fromOffset(290, 160)
-loadFrame.Position = UDim2.fromScale(0.5, 0.5)
-loadFrame.AnchorPoint = Vector2.new(0.5, 0.5)
+-- Keep the loader aligned with the hub on the right side.
+loadFrame.Position = UDim2.new(1, -20, 0.5, 0)
+loadFrame.AnchorPoint = Vector2.new(1, 0.5)
 loadFrame.BackgroundColor3 = Color3.fromRGB(13, 13, 15)
 loadFrame.BackgroundTransparency = 1
 loadFrame.BorderSizePixel = 0
